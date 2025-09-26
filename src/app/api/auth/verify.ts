@@ -1,6 +1,14 @@
 import type { NextApiRequest, NextApiResponse } from 'next';
 import jwt from 'jsonwebtoken';
+/*
+import {createUser, findUserByEmail} from '../../../utils/userStore'
+const decoded = jwt.verify(tokenize, JWT_SECRET);
+const user = findUserByEmail(decoded.email);
+if (!user) {
+  return res.status(404).json({valid : false, error: "utilisateur introuvable"});
 
+}
+  */
 const JWT_SECRET = process.env.JWT_SECRET || 'dev_secret_key';
 
 export default function handler(req: NextApiRequest, res: NextApiResponse) {

@@ -32,7 +32,7 @@ function SignupPage() {
         <input type="email" placeholder="Email" value={email} onChange={e => setEmail(e.target.value)} required className="w-full mb-2 p-2 border rounded" />
         <input type="password" placeholder="Mot de passe" value={password} onChange={e => setPassword(e.target.value)} required className="w-full mb-2 p-2 border rounded" />
         {error && <div className="text-red-500 mb-2">{error}</div>}
-        <button type="submit" className="w-full bg-blue-600 text-white p-2 rounded">S'inscrire</button>
+        <button type="submit" className="w-full bg-blue-600 text-white p-2 rounded">Sinscrire</button>
       </form>
     </div>
   );
