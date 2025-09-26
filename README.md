@@ -1,55 +1,53 @@
-# Xpulse - Multipurpose Next.js Admin and Webapp UI Kit
+🔐 Authentification Sécurisée – Next.js
+📌 Contexte
 
-[![cssninja-discord](https://img.shields.io/discord/785473098069311510?label=join%20us%20on%20discord&color=6944EC)](https://go.cssninja.io/discord)
+Ce projet a été réalisé dans le cadre d’un test technique.
+Il s’agit de développer un système d’authentification complet et sécurisé basé sur Next.js, respectant les bonnes pratiques de sécurité modernes.
 
-## ▶️ Getting started
+🚀 Fonctionnalités
 
-First of all, Thank you so much for purchasing this template and for being our loyal customer. You are awesome! You are entitled to get free lifetime updates to this product and support from the cssninjaStudio team directly. **Xpulse** is a product built by [cssninjaStudio](https://cssninja.io/) and [Digisquad](https://digisquad.io/).
+✨ Gestion complète du cycle utilisateur :
 
-### Prerequisites
+🔑 Connexion (auth-login-v2)
 
-1. A recent web browser (Chrome, Edge, Firefox, ...)
-2. [Node.js LTS](https://nodejs.org/en/) _(> 18 with pnpm > 8)_ installed
-3. Knowledge with [Typescript](https://github.com/microsoft/typescript) _(should not be installed globally)_
-4. Knowledge with [Tailwind CSS](https://tailwindcss.com/)
-5. (recommended) [VSCode](https://code.visualstudio.com/)
+🆕 Inscription (auth-signup-v2)
 
-#### Install Node.js
+🔄 Réinitialisation du mot de passe (auth-forgot)
 
-1. Check if you already have Node.js installed. Run this command in your terminal:
+🔒 Sécurité et bonnes pratiques intégrées :
 
-```bash
-node -v
-```
+Hashage sécurisé des mots de passe avec bcrypt
 
-If node is not installed on your machine, you can go to the official nodejs.org website, and choose the version depending on your operating system:
+Gestion des sessions via JWT
 
-- <a href="https://nodejs.org/en/download/" target="_blank">Install Node.js and npm on Windows, Linux or Mac OSX</a>
-- <a href="https://github.com/nvm-sh/nvm" target="_blank">Or, install Node Version Manager to quickly install and use different versions of Node.js</a>
+Middleware de protection des routes sensibles
 
-2. Enable pnpm with corepack
+Protection contre :
 
-```bash
-corepack enable
-corepack prepare pnpm@latest --activate
-```
+XSS (échappement des entrées utilisateur)
 
-> _corepack is installed with node from **v16.13.x**, if your version is below, install it with: `npm install -g corepack`_
+CSRF (tokens et validation sécurisée)
 
-To setup the template and start installing project dependencies, run:
+Injection SQL (requêtes paramétrées avec ORM / query builder)
 
-```bash
-pnpm install
-```
 
-> **Note:** This will install depenencies form all packages that matches with `pnpm-workspace.yaml`. If you need to clear all `node_modules`, you can use `pnpm clear:all` command.
+🛠️ Stack Technique
 
+Frontend & Backend : Next.js
+
+Langage : JavaScript / TypeScript (si tu as utilisé TS)
+
+Base de données : PostgreSQL (ou préciser MySQL/SQLite si différent)
+
+Auth : JWT + bcrypt
+
+UI : TailwindCSS + composants personnalisés
 ## 🔃 Run a development server
 
 To start the development server, run:
 
 ```bash
-pnpm dev
+npm run dev
 ```
 
 This will run the `dev` script from the `package.json` file.
@@ -70,21 +68,6 @@ docker run -p 3000:3000 nextjsui
 ```
 L’application sera accessible sur [http://localhost:3000](http://localhost:3000)
 
-### Docker Compose
-```bash
-docker compose up --build
-```
-Cela utilise le fichier `docker-compose.yml` pour lancer le service automatiquement.
-
----
-Notre online documentation est une excellente ressource pour apprendre à utiliser Xpulse.
-Nous essayons de la garder à jour, vous y trouverez les dernières informations.
-
-- [Accéder à la documentation en ligne](https://docs.cssninja.io/xpulse)
-
-> Nous avons aussi une communauté Discord où vous pouvez poser vos questions et partager votre travail : [discord community](https://go.cssninja.io/discord)
-
----
 
 ## Sécurité et choix d'implémentation
 
