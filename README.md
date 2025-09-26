@@ -58,12 +58,31 @@ This will run the `dev` script from the `package.json` file.
 
 ## 💡 What to do next ?
 
-Our online documentation is a great place to learn how to use Xpulse.
-We try to keep it mostly up to date, so you can always find the latest information.
 
-- [Access Online Documentation](https://docs.cssninja.io/xpulse)
+## 🚀 Tester le projet avec Docker
 
-> We also have a great [discord community](https://go.cssninja.io/discord) where you can ask questions and show your work.
+Vous pouvez lancer l’application dans un conteneur Docker pour faciliter les tests et le partage :
+
+### Docker
+```bash
+docker build -t nextjsui .
+docker run -p 3000:3000 nextjsui
+```
+L’application sera accessible sur [http://localhost:3000](http://localhost:3000)
+
+### Docker Compose
+```bash
+docker compose up --build
+```
+Cela utilise le fichier `docker-compose.yml` pour lancer le service automatiquement.
+
+---
+Notre online documentation est une excellente ressource pour apprendre à utiliser Xpulse.
+Nous essayons de la garder à jour, vous y trouverez les dernières informations.
+
+- [Accéder à la documentation en ligne](https://docs.cssninja.io/xpulse)
+
+> Nous avons aussi une communauté Discord où vous pouvez poser vos questions et partager votre travail : [discord community](https://go.cssninja.io/discord)
 
 ---
 
