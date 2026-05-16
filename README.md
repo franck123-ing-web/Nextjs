@@ -1,20 +1,20 @@
-🔐 Authentification Sécurisée – Next.js
-📌 Contexte
+ Authentification Sécurisée – Next.js
+  Contexte
 
 Ce projet a été réalisé dans le cadre d’un test technique.
 Il s’agit de développer un système d’authentification complet et sécurisé basé sur Next.js, respectant les bonnes pratiques de sécurité modernes.
 
-🚀 Fonctionnalités
+ Fonctionnalités
 
-✨ Gestion complète du cycle utilisateur :
+ Gestion complète du cycle utilisateur :
 
-🔑 Connexion (auth-login-v2)
+  Connexion (auth-login-v2)
 
-🆕 Inscription (auth-signup-v2)
+  Inscription (auth-signup-v2)
 
-🔄 Réinitialisation du mot de passe (auth-forgot)
+  Réinitialisation du mot de passe (auth-forgot)
 
-🔒 Sécurité et bonnes pratiques intégrées :
+  Sécurité et bonnes pratiques intégrées :
 
 Hashage sécurisé des mots de passe avec bcrypt
 
@@ -31,7 +31,7 @@ CSRF (tokens et validation sécurisée)
 Injection SQL (requêtes paramétrées avec ORM / query builder)
 
 
-🛠️ Stack Technique
+  Stack Technique
 
 Frontend & Backend : Next.js
 
@@ -42,7 +42,7 @@ Base de données : PostgreSQL (ou préciser MySQL/SQLite si différent)
 Auth : JWT + bcrypt
 
 UI : TailwindCSS + composants personnalisés
-## 🔃 Run a development server
+##  Run a development server
 
 To start the development server, run:
 
@@ -54,10 +54,10 @@ This will run the `dev` script from the `package.json` file.
 
 > Access the Xpulse frontend in your browser at [http://localhost:3000/](http://localhost:3000/)
 
-## 💡 What to do next ?
+##   What to do next ?
 
 
-## 🚀 Tester le projet avec Docker
+##   Tester le projet avec Docker
 
 Vous pouvez lancer l’application dans un conteneur Docker pour faciliter les tests et le partage :
 
